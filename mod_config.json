@@ -1,0 +1,14 @@
+{
+  "fAIM_SnapStrength": 0.18,
+  "fAIM_AngleStep": 0.25,
+  "fAIM_MaxSnapPerFrame": 1.2,
+  "fAIM_NoRecoilMultiplier": 0.85,
+  "fAIM_SnapLineThickness": 0.8,
+  "fESP_LineThickness": 0.7,
+  "fESP_SkeletonThickness": 0.7,
+  "fESP_HiddenAlpha": 0.25,
+  "bAutoPlay": false,
+  "bESP_DrawPredictionLine": true,
+  "bESP_DrawPockets": true,
+  "bImguiAutoSave": true
+}

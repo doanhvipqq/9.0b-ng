@@ -1,0 +1,77 @@
+{
+    "_comment": "ImGui Style JSON - Compact Modern Layout (no color change)",
+    "Alpha": 0.96,
+    "DisabledAlpha": 0.6,
+    "WindowPadding": [
+        12,
+        8
+    ],
+    "WindowRounding": 12.0,
+    "WindowBorderSize": 1.0,
+    "WindowMinSize": [
+        180,
+        80
+    ],
+    "WindowTitleAlign": [
+        0.5,
+        0.5
+    ],
+    "ChildRounding": 8.0,
+    "ChildBorderSize": 0.5,
+    "PopupRounding": 10.0,
+    "PopupBorderSize": 0.5,
+    "FramePadding": [
+        10,
+        6
+    ],
+    "FrameRounding": 6.0,
+    "FrameBorderSize": 0.0,
+    "ItemSpacing": [
+        8,
+        5
+    ],
+    "ItemInnerSpacing": [
+        6,
+        4
+    ],
+    "CellPadding": [
+        6,
+        4
+    ],
+    "TouchExtraPadding": [
+        0,
+        0
+    ],
+    "IndentSpacing": 18.0,
+    "ColumnsMinSpacing": 6.0,
+    "ScrollbarSize": 8.0,
+    "ScrollbarRounding": 8.0,
+    "GrabMinSize": 10.0,
+    "GrabRounding": 6.0,
+    "LogSliderDeadzone": 4.0,
+    "TabRounding": 6.0,
+    "TabBorderSize": 0.0,
+    "TabMinWidthForCloseButton": 0.0,
+    "ButtonTextAlign": [
+        0.5,
+        0.5
+    ],
+    "SelectableTextAlign": [
+        0.0,
+        0.5
+    ],
+    "DisplayWindowPadding": [
+        6,
+        6
+    ],
+    "DisplaySafeAreaPadding": [
+        3,
+        3
+    ],
+    "MouseCursorScale": 1.0,
+    "AntiAliasedLines": true,
+    "AntiAliasedLinesUseTex": true,
+    "AntiAliasedFill": true,
+    "CurveTessellationTol": 1.25,
+    "CircleTessellationMaxError": 0.3
+}
